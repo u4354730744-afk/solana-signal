@@ -4,6 +4,10 @@
 
 Built from scratch during the Superteam × CoinGecko **Long Tail** hackathon (AI Agents track, build window 1–15 Dec 2026). New project, one track.
 
+![Home](screenshots/01-home.png)
+![Low-risk brief](screenshots/02-brief-low-risk.png)
+![Extreme-risk brief](screenshots/03-brief-extreme-risk.png)
+
 ## Run it (30 seconds)
 
 No build step, no dependencies. Any static server works:
