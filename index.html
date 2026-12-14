@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solana Signal — Token Due-Diligence Agent</title>
+<meta name="description" content="Paste a Solana token mint. The agent gathers CoinGecko onchain data and writes a due-diligence brief where every number cites its source.">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📡</text></svg>">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="logo">📡</span>
+    <div>
+      <h1>Solana Signal</h1>
+      <p class="tagline">Token due diligence with receipts — every number cites its source.</p>
+    </div>
+  </div>
+  <div class="mode-box">
+    <label for="mode">Data mode</label>
+    <select id="mode">
+      <option value="sample">Sample data (instant, illustrative)</option>
+      <option value="geckoterminal">Live · GeckoTerminal public API (no key)</option>
+      <option value="coingecko">Live · CoinGecko API (your Demo key)</option>
+    </select>
+    <div id="key-row" class="key-row" hidden>
+      <input id="api-key" type="password" placeholder="Paste your CoinGecko Demo API key" autocomplete="off">
+      <span class="key-note">Stored only in your browser (localStorage), sent only to api.coingecko.com.</span>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="panel input-panel">
+    <h2>Run a due-diligence brief</h2>
+    <p class="hint">Paste a Solana token mint address, or pick a token below. The agent fetches market + onchain data, cross-checks it, scores risk against a public rubric, and writes a cited memo.</p>
+    <div class="input-row">
+      <input id="mint" type="text" placeholder="Solana mint address, e.g. DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263 (BONK)" spellcheck="false">
+      <button id="run" class="primary">Run agent</button>
+    </div>
+    <div class="chips" id="chips"></div>
+    <div id="trending-box">
+      <h3 id="trending-title">Trending Solana pools</h3>
+      <div id="trending" class="trending">Loading…</div>
+    </div>
+  </section>
+
+  <section class="panel" id="pipeline-panel" hidden>
+    <h2>Agent pipeline</h2>
+    <ol id="pipeline" class="pipeline"></ol>
+    <div id="error-box" class="error-box" hidden></div>
+  </section>
+
+  <section id="brief" hidden></section>
+
+  <section class="panel" id="watch-panel" hidden>
+    <h2>Watchlist — what changed since your last brief</h2>
+    <p class="hint">Briefs you save are snapshotted in your browser. Re-run a token later and the agent diffs price, liquidity, holders and risk score against the snapshot.</p>
+    <div id="watchlist"></div>
+  </section>
+
+  <section class="panel rubric-panel">
+    <h2>Risk rubric (public, deterministic)</h2>
+    <p class="hint">0 = fewest observed risk signals, 100 = most. Same inputs always give the same score. Missing data scores the factor maximum and is labelled as missing — the agent never invents a number.</p>
+    <div id="rubric"></div>
+  </section>
+</main>
+
+<footer>
+  <p>Data by <a href="https://www.coingecko.com/en/api" target="_blank" rel="noopener">CoinGecko API</a> (onchain data powered by GeckoTerminal). Sample mode uses illustrative data, clearly labelled, and is not live market data.</p>
+  <p>Built for the Superteam × CoinGecko “Long Tail” hackathon, AI Agents track. Not financial advice.</p>
+</footer>
+
+<script src="sample-data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
