@@ -2,8 +2,8 @@
 
 **Title:** Solana Signal — Token Due-Diligence Agent with Cited Numbers
 
-**Live demo:** <LIVE_DEMO_URL>
-**GitHub repo:** <GITHUB_REPO_URL>
+**Live demo:** https://u4354730744-afk.github.io/solana-signal/
+**GitHub repo:** https://github.com/u4354730744-afk/solana-signal
 **Demo video:** <DEMO_VIDEO_URL>
 
 ## Description (paste into the submission form)

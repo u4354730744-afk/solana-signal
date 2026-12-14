@@ -19,7 +19,7 @@ python3 -m http.server 8000
 # open http://localhost:8000
 ```
 
-Or open the live demo: **<LIVE_DEMO_URL>**
+Or open the live demo: **https://u4354730744-afk.github.io/solana-signal/**
 
 ### Three data modes
 
