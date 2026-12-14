@@ -84,7 +84,7 @@ Deploy: push to GitHub, enable Pages on the default branch root. Done.
 
 ## Demo video
 
-https://youtube.com/shorts/MbALx2VjIwY (≤3 min: sample brief → extreme-risk brief → watchlist diff → live mode)
+https://youtu.be/gbPo8iRGDlU (≤3 min: sample brief → extreme-risk brief → watchlist diff → live mode)
 
 ## Disclaimer
 

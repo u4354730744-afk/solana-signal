@@ -4,7 +4,7 @@
 
 **Live demo:** https://u4354730744-afk.github.io/solana-signal/
 **GitHub repo:** https://github.com/u4354730744-afk/solana-signal
-**Demo video:** https://youtube.com/shorts/MbALx2VjIwY
+**Demo video:** https://youtu.be/gbPo8iRGDlU
 
 ## Description (paste into the submission form)
 
